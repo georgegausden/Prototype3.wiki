@@ -1,4 +1,4 @@
-Prototype 2
+Prototype 3
 
 In this prototype, I wanted to test the idea of a game getting progressively more difficult as the user gets closer to winning. In the context of my game, the scene gets darker the more a player picks up coins, making it harder for the player the know where the next coins are. There is also a time limit that is meant to add stress to the player. The questions I have for the play-testers are the following: "How do you feel knowing that each time you pick up a coin, you can see less of your surroundings?" "Do you feel that the timer is necessary to generate a feeling of stress or is the fact that it gets dark enough to generate stress?" "What do you think of the idea of the flashlight that gets dimmer if you don't interact with the game?"
 
